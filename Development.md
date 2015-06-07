@@ -1,1 +1,0 @@
-Contains references to a detailed pages related to the current development process!
